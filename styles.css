@@ -1,0 +1,70 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: url('https://t3.ftcdn.net/jpg/06/26/38/26/360_F_626382685_IqmTKcsOaXSrgu2S2YEZy7TPiKIe7kdX.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #333;
+}
+
+header {
+    background-color: rgba(255,255,255,0.9);
+    padding: 20px;
+    text-align: center;
+}
+
+footer {
+    background-color: rgba(255,255,255,0.9);
+    padding: 10px;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+}
+
+.sidebar {
+    width: 200px;
+    background-color: rgba(255,255,255,0.8);
+    padding: 20px;
+}
+
+.content {
+    flex: 1;
+    padding: 20px;
+    background-color: rgba(255,255,255,0.9);
+}
+
+.books-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(200px,1fr));
+    gap: 20px;
+}
+
+.book-card {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.book-card h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.book-card p {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+button {
+    padding: 8px 12px;
+    margin-top: 5px;
+    cursor: pointer;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0 15px;
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кітап дүкені</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>📚 Кітап дүкені</h1>
+    </header>
+
+    <div class="container">
+        <aside class="sidebar">
+            <h2>Меню</h2>
+            <ul>
+                <li><a href="#books-section">Кітаптар</a></li>
+                <li><a href="#cart-section">Себет</a></li>
+                <li><a href="#payment-section">Төлем</a></li>
+            </ul>
+        </aside>
+
+        <main class="content">
+            <!-- Кітаптар тізімі -->
+            <section id="books-section">
+                <h2>Кітаптар тізімі</h2>
+                <div id="books-list" class="books-grid">
+                    <!-- Кітаптар JS арқылы қосылады -->
+                </div>
+            </section>
+
+            <!-- Себет -->
+            <section id="cart-section">
+                <h2>Себет</h2>
+                <div id="cart-list"></div>
+                <p id="total-price">Жалпы: 0 ₸</p>
+            </section>
+
+            <!-- Төлем -->
+            <section id="payment-section">
+                <h2>Төлем</h2>
+                <form id="payment-form">
+                    <label>Клиент аты-жөні:</label>
+                    <input type="text" id="client-name" required>
+
+                    <label>Телефон немесе карта номері:</label>
+                    <input type="text" id="client-contact" required>
+
+                    <button type="button" id="print-button">Басып шығару</button>
+                </form>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <p>© 2025 Кітап дүкені</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
